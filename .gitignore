@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+.derivedData/
+build/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# Local/generated artifacts
+.tmp/
+*.log
+
+# Private service configuration
+PocketPivot/GoogleService-Info.plist
+
+# Local skill/reference downloads, not part of the game source
+app-store-preflight-skills-main/
+app-store-review-skill-main/
+
+# Older generated project/script copies at the workspace root; the canonical project is PocketPivot/PocketPivot.xcodeproj
+/PocketPivot.xcodeproj/
+/scripts/
